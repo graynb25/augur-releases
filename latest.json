@@ -1,0 +1,13 @@
+{
+    "version":  "0.3.0",
+    "notes":  "Augur 0.3.0 release: per-user installer with bundled Python capture helper runtime, signed update manifest and portable zip.",
+    "pub_date":  "2026-12-19T22:09:58Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVLSHhFQTZmOHNVc1F0aXVZVzBRR29JeWd1U1BxK1ZtMTZpK0wyN1AweDJ3dThQTUFwTnpNMDBLQXRKOTZQVG9pcE5kalJjRWlIWjRuNzBGbkN6alVRUT0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjMuMA0KaGxmeEkyL2hMVk0zN0Nramo1NGFGb29sYzA4TWkraTB3ZkcvK1BjV2tZQnFMTkFJT2FhRXVqRHpyVjJmV0JrS0dLSzdiWUZueHQzVFo0WmNlNkFPQnc9PQ0K",
+                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.3.0/Augur_0.3.0_x64-setup.exe",
+                                             "sha256":  "ce4835eb96eced234942e38c89799b57bfff168deb858a1fe2491e6f2d2ed596",
+                                             "size":  22448876
+                                         }
+                  }
+}
