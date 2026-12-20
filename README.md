@@ -15,17 +15,17 @@ The source repository stays private. No source code, captures, videos or persona
 
 ## Current status
 
-v0.3.2 was published on 2026-12-20 and is the current build. v0.3.0 was the first public build and v0.3.1 added the tray icon, real app icon and plain-language UI.
+v0.3.3 was published on 2026-12-20 and is the current build. v0.3.0 was the first public build, v0.3.1 added the tray icon, real app icon and plain-language UI, and v0.3.2 fixed Settings clicks, the compact footer, mid-session ping and live capture leases.
 
-- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.2
-- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.2/Augur_0.3.2_x64-setup.exe (22,625,130 bytes, SHA-256 `4c936707e4e66cb90d79b4e74ff70647f7fffdc5dd5d2eab34395928b9a08390`)
-- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.2/Augur_0.3.2_portable_x64.zip (28,930,941 bytes, SHA-256 `f43870ad47089793c18033bbf49366082b7680f25828826acd92ba589d3d040f`)
+- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.3
+- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.3/Augur_0.3.3_x64-setup.exe (22,632,886 bytes, SHA-256 `39f4e1f89145f2bbac78192b4f9f68965f77931d8af3b5decd403d6010b2c1b0`)
+- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.3/Augur_0.3.3_portable_x64.zip (28,937,142 bytes, SHA-256 `2e97ffcf262bede7c430c501eb2e585763df0b5dfc425d91fb0e79805b0e3694`)
 - Checksums: [SHA256SUMS.txt](SHA256SUMS.txt)
 - Update manifest: [latest.json](latest.json)
-- Release notes: [RELEASE_NOTES_v0.3.2.md](RELEASE_NOTES_v0.3.2.md)
-- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.1
+- Release notes: [RELEASE_NOTES_v0.3.3.md](RELEASE_NOTES_v0.3.3.md)
+- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.2
 
-v0.3.2 fixes Settings and update buttons not responding to clicks, restores the compact meter footer to the accepted v0.2.6 look with only the signal bars and ms number (no Ping text), restores real measured ping when launching while the game is already open, and rejects dead capture files through live writer leases so a fresh capture starts and identity/ping keep updating. See the release notes for details.
+v0.3.3 adds native menu hiding for Select Character and world map transitions, fixes the missing-latency footer slot while keeping ping band colors, makes the hover options panel hide reliably, follows the ExitLag relay flow after launch before login, resolves the current character from the newest QuestLog profile and hides stale pre-login names, and shows and updates Shugo keys and Odyle energy at login, on fresh signals and on character switches. See the release notes for details.
 
 Requirements: Windows 10 or 11 x64, Aion 2, and Npcap installed for passive local capture. No Python install is needed; the package bundles the Python 3.12.10 embeddable runtime for the capture helper. The installer is currently unsigned, so Windows SmartScreen may warn; verify the SHA-256 before running.
 
@@ -43,10 +43,10 @@ RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr
 Verify an installer manually:
 
 ```
-minisign -V -P RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr -m Augur_0.3.2_x64-setup.exe
+minisign -V -P RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr -m Augur_0.3.3_x64-setup.exe
 ```
 
-The trusted comment must match the manifest version, for example `version:0.3.2`.
+The trusted comment must match the manifest version, for example `version:0.3.3`.
 
 ## Disclaimer
 

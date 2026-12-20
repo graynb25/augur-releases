@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.2",
-    "notes":  "Augur 0.3.2: fixes Settings and update buttons not responding to clicks, removes invented Ping text from the compact meter (signal bars plus ms number only, no footer overlap), restores real ping from the recent capture on mid-session attach, and requires live capture writer leases so Augur never attaches to a dead capture and keeps ping and identity updating.",
-    "pub_date":  "2026-12-20T05:57:29Z",
+    "version":  "0.3.3",
+    "notes":  "Augur v0.3.3 adds native menu hiding for Select Character and world map transitions; keeps the hover options panel from staying pinned open after mouse leave or after returning from Edit layout; keeps the separator between the signal bars and FPS when latency is missing; fixes live flow discovery so launching before login follows the ExitLag game relays; resolves the current character from the newest QuestLog profile and hides stale pre-login saved names; and shows and updates Shugo keys and Odyle energy at login, on fresh signals and on character switches. It carries the v0.3.2 fixes: Settings and update buttons respond, the compact meter shows only signal bars plus ms without overlap, ping appears after mid-session attach, and identity refreshes after login. Residual limits: the installer is unsigned, Npcap is required for passive capture, two Select Character camera-cut seconds with no game UI anchor remain unmatched, Ping_RS latency updates every 10 seconds, and a mid-session launch older than six hours with no fresh wire announcement hides the saved identity instead of showing an old character.",
+    "pub_date":  "2026-12-20T17:50:03Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVQVVRZamFveUFvZVQ2a2QyU0JsUlI3Mzc0dW5IOHNaUTA0c0FKbEVkMkNjb3hWUUFJUGhHRStMNnVLNnNPd0J5VkJUbUw0eDVtaDVlZHBJNW1rU1pBdz0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjMuMg0KbEV2M0k5M2xTUm5ibFY0REk5SGh1dnFXdU42b3VJcklQcHJlRnBxN1A0ZHEwUGFYR0V2eHpvU01obk9ENDlHK202a0pNSUlPeUVGc1hNeXZVSjlqQkE9PQ0K",
-                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.3.2/Augur_0.3.2_x64-setup.exe",
-                                             "sha256":  "4c936707e4e66cb90d79b4e74ff70647f7fffdc5dd5d2eab34395928b9a08390",
-                                             "size":  22625130
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVJNU8xTFhWcUJmY0c0WFhmY3I5V0FIUENVMnQ0aHYrd1RXVk1ENlJsaHpDM2RjMjJDY3JHeTIxajI1Ym1qRXRXVFJ1M0grMkViVDYzMC8wV2h2eXpnOD0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjMuMw0Kc3ZpajFBSitXNEE5MFZ2MStsSU0vZy9wT2MzaGVwajl1NVhYaXlaZEFQYTlpVnhZQjdHSmJxditCTGJQaElnS2xEdWVhM1liN2FNaU5HeSt3czBCQWc9PQ0K",
+                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.3.3/Augur_0.3.3_x64-setup.exe",
+                                             "sha256":  "39f4e1f89145f2bbac78192b4f9f68965f77931d8af3b5decd403d6010b2c1b0",
+                                             "size":  22632886
                                          }
                   }
 }
