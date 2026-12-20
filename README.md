@@ -15,14 +15,17 @@ The source repository stays private. No source code, captures, videos or persona
 
 ## Current status
 
-v0.3.0 was published on 2026-12-19 and is the first public build.
+v0.3.1 was published on 2026-12-20 and is the current build. v0.3.0 was the first public build.
 
-- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.0
-- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.0/Augur_0.3.0_x64-setup.exe (22,448,876 bytes, SHA-256 `ce4835eb96eced234942e38c89799b57bfff168deb858a1fe2491e6f2d2ed596`)
-- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.0/Augur_0.3.0_portable_x64.zip (28,870,925 bytes, SHA-256 `b541da2c55c9c9680422b0290b59b5c93bc0973d1bcac0110baf4f95e1b23a86`)
+- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.1
+- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.1/Augur_0.3.1_x64-setup.exe (22,604,835 bytes, SHA-256 `ba4c417021e8692569417a6bcc7597adb9783841120f073389b0375aa362d79b`)
+- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.1/Augur_0.3.1_portable_x64.zip (28,908,031 bytes, SHA-256 `d4e21a07b2becab908315d69ed83e58afa25c7169601a00399aeb0c8996e3f56`)
 - Checksums: [SHA256SUMS.txt](SHA256SUMS.txt)
 - Update manifest: [latest.json](latest.json)
-- Release notes: [RELEASE_NOTES_v0.3.0.md](RELEASE_NOTES_v0.3.0.md)
+- Release notes: [RELEASE_NOTES_v0.3.1.md](RELEASE_NOTES_v0.3.1.md)
+- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.0
+
+v0.3.1 fixes the shell polish issues found in the first live test of v0.3.0: it removes the developer control strip from normal launches, replaces the stock Flutter icon with the Augur brand icon on the app, installer and shortcut, adds a native system tray icon with Settings, Edit layout, Reset meter position and Exit Augur, and replaces technical wording in user-facing screens with plain language. See the release notes for details.
 
 Requirements: Windows 10 or 11 x64, Aion 2, and Npcap installed for passive local capture. No Python install is needed; the package bundles the Python 3.12.10 embeddable runtime for the capture helper. The installer is currently unsigned, so Windows SmartScreen may warn; verify the SHA-256 before running.
 
@@ -40,10 +43,10 @@ RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr
 Verify an installer manually:
 
 ```
-minisign -V -P RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr -m Augur_0.3.0_x64-setup.exe
+minisign -V -P RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr -m Augur_0.3.1_x64-setup.exe
 ```
 
-The trusted comment must match the manifest version, for example `version:0.3.0`.
+The trusted comment must match the manifest version, for example `version:0.3.1`.
 
 ## Disclaimer
 
