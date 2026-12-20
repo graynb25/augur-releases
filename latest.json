@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.1",
-    "notes":  "Augur 0.3.1: hides the developer control strip from normal launches, adds the Augur app, installer, shortcut and tray icon with a system tray menu (Settings, Edit layout, Reset meter position, Exit Augur), and replaces technical wording in user-facing screens with plain language.",
-    "pub_date":  "2026-12-20T03:46:34Z",
+    "version":  "0.3.2",
+    "notes":  "Augur 0.3.2: fixes Settings and update buttons not responding to clicks, removes invented Ping text from the compact meter (signal bars plus ms number only, no footer overlap), restores real ping from the recent capture on mid-session attach, and requires live capture writer leases so Augur never attaches to a dead capture and keeps ping and identity updating.",
+    "pub_date":  "2026-12-20T05:57:29Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVHblFiRzUrNW9GbnVmcUx6WE9wSU93RVRiUURqUWp0OElkT0l5NUY0VlM4WjJlUTY5U09MMkVIemVja0JMQUdjRW1kYnVuMmdYbWtRRm0wb2x0a093OD0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjMuMQ0KQmhCcXo0TXM5eDNHa2luYkk1eEVsZWJIRzJ1MFpGcFZoTm5PZWE5eGNlMlp4VmcxRW83bHR5NjJNRi9hRy8yVzZZdm5QM3JMenV2RHgrS29rQkt3QXc9PQ0K",
-                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.3.1/Augur_0.3.1_x64-setup.exe",
-                                             "sha256":  "ba4c417021e8692569417a6bcc7597adb9783841120f073389b0375aa362d79b",
-                                             "size":  22604835
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVQVVRZamFveUFvZVQ2a2QyU0JsUlI3Mzc0dW5IOHNaUTA0c0FKbEVkMkNjb3hWUUFJUGhHRStMNnVLNnNPd0J5VkJUbUw0eDVtaDVlZHBJNW1rU1pBdz0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjMuMg0KbEV2M0k5M2xTUm5ibFY0REk5SGh1dnFXdU42b3VJcklQcHJlRnBxN1A0ZHEwUGFYR0V2eHpvU01obk9ENDlHK202a0pNSUlPeUVGc1hNeXZVSjlqQkE9PQ0K",
+                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.3.2/Augur_0.3.2_x64-setup.exe",
+                                             "sha256":  "4c936707e4e66cb90d79b4e74ff70647f7fffdc5dd5d2eab34395928b9a08390",
+                                             "size":  22625130
                                          }
                   }
 }

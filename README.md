@@ -15,17 +15,17 @@ The source repository stays private. No source code, captures, videos or persona
 
 ## Current status
 
-v0.3.1 was published on 2026-12-20 and is the current build. v0.3.0 was the first public build.
+v0.3.2 was published on 2026-12-20 and is the current build. v0.3.0 was the first public build and v0.3.1 added the tray icon, real app icon and plain-language UI.
 
-- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.1
-- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.1/Augur_0.3.1_x64-setup.exe (22,604,835 bytes, SHA-256 `ba4c417021e8692569417a6bcc7597adb9783841120f073389b0375aa362d79b`)
-- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.1/Augur_0.3.1_portable_x64.zip (28,908,031 bytes, SHA-256 `d4e21a07b2becab908315d69ed83e58afa25c7169601a00399aeb0c8996e3f56`)
+- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.2
+- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.2/Augur_0.3.2_x64-setup.exe (22,625,130 bytes, SHA-256 `4c936707e4e66cb90d79b4e74ff70647f7fffdc5dd5d2eab34395928b9a08390`)
+- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.2/Augur_0.3.2_portable_x64.zip (28,930,941 bytes, SHA-256 `f43870ad47089793c18033bbf49366082b7680f25828826acd92ba589d3d040f`)
 - Checksums: [SHA256SUMS.txt](SHA256SUMS.txt)
 - Update manifest: [latest.json](latest.json)
-- Release notes: [RELEASE_NOTES_v0.3.1.md](RELEASE_NOTES_v0.3.1.md)
-- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.0
+- Release notes: [RELEASE_NOTES_v0.3.2.md](RELEASE_NOTES_v0.3.2.md)
+- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.1
 
-v0.3.1 fixes the shell polish issues found in the first live test of v0.3.0: it removes the developer control strip from normal launches, replaces the stock Flutter icon with the Augur brand icon on the app, installer and shortcut, adds a native system tray icon with Settings, Edit layout, Reset meter position and Exit Augur, and replaces technical wording in user-facing screens with plain language. See the release notes for details.
+v0.3.2 fixes Settings and update buttons not responding to clicks, restores the compact meter footer to the accepted v0.2.6 look with only the signal bars and ms number (no Ping text), restores real measured ping when launching while the game is already open, and rejects dead capture files through live writer leases so a fresh capture starts and identity/ping keep updating. See the release notes for details.
 
 Requirements: Windows 10 or 11 x64, Aion 2, and Npcap installed for passive local capture. No Python install is needed; the package bundles the Python 3.12.10 embeddable runtime for the capture helper. The installer is currently unsigned, so Windows SmartScreen may warn; verify the SHA-256 before running.
 
@@ -43,10 +43,10 @@ RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr
 Verify an installer manually:
 
 ```
-minisign -V -P RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr -m Augur_0.3.1_x64-setup.exe
+minisign -V -P RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr -m Augur_0.3.2_x64-setup.exe
 ```
 
-The trusted comment must match the manifest version, for example `version:0.3.1`.
+The trusted comment must match the manifest version, for example `version:0.3.2`.
 
 ## Disclaimer
 
