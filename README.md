@@ -15,17 +15,17 @@ The source repository stays private. No source code, captures, videos or persona
 
 ## Current status
 
-v0.3.5 was published on 2026-12-25 and is the current build. v0.3.4 refreshed the HUD visuals, layout editor and reliability, v0.3.3 added Select Character/world map menu hiding, hover panel autohide, relay flow rediscovery, newest-profile identity and Shugo/Odyle login updates, v0.3.2 fixed Settings clicks, the compact footer, mid-session ping and live capture leases, v0.3.1 added the tray icon, real app icon and plain-language UI, and v0.3.0 was the first public build.
+v0.3.6 was published on 2026-12-25 and is the current build. v0.3.5 fixed the mid-fight boss-drop regression and BossPlate stagger break state, v0.3.4 refreshed the HUD visuals, layout editor and reliability, v0.3.3 added Select Character/world map menu hiding, hover panel autohide, relay flow rediscovery, newest-profile identity and Shugo/Odyle login updates, v0.3.2 fixed Settings clicks, the compact footer, mid-session ping and live capture leases, v0.3.1 added the tray icon, real app icon and plain-language UI, and v0.3.0 was the first public build.
 
-- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.5
-- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.5/Augur_0.3.5_x64-setup.exe (23,332,622 bytes, SHA-256 `e2cc47de047339ac2d7462c57ae683c33bbe01a8d6b4a21236df7865e5bc27c2`)
-- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.5/Augur_0.3.5_portable_x64.zip (30,045,260 bytes, SHA-256 `cd71758fdda2578dd3174929533ccb72dcbbe0f48676476bc36e54fcce2dbcfa`)
+- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.6
+- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.6/Augur_0.3.6_x64-setup.exe (23,336,841 bytes, SHA-256 `b24a570ff9915ee2c17b6fcd6eeb874b98284f07eee13e4d2a9102594602f803`)
+- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.6/Augur_0.3.6_portable_x64.zip (30,051,100 bytes, SHA-256 `bc78b3c61c0ab7f6df922ce8a7ef47019a1c1fa075bb7e237b4f26d6e41bce1f`)
 - Checksums: [SHA256SUMS.txt](SHA256SUMS.txt)
 - Update manifest: [latest.json](latest.json)
-- Release notes: [RELEASE_NOTES_v0.3.5.md](RELEASE_NOTES_v0.3.5.md)
-- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.4
+- Release notes: [RELEASE_NOTES_v0.3.6.md](RELEASE_NOTES_v0.3.6.md)
+- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.5
 
-v0.3.5 fixes the mid-fight combat meter drop introduced in v0.3.4 when the live raw record buffer drained past 16,384 records (preserving boss spawn, damage, HP, stagger, enrage, death, target and roster state across overlapping front-drains, and trimming after folding each batch), and fixes BossPlate stagger display so the violet Staggered state triggers only on the actual stagger break (state 3) instead of while building (activated true, state 1). See the release notes for details.
+v0.3.6 fixes the floating gold squares beside Hidden cube cards, compacts Target and Alert overlays into snug horizontal revamp pills while preserving revamp styling, tightens BossPlate/PartyPlate from 452px to 420px and prevents leader DPS `/s` clipping, and replaces synchronous `tasklist.exe` spawning in the live bridge with a fast Win32 Toolhelp32 check plus direct JSON field hashing on overlapping drains. See the release notes for details.
 
 Requirements: Windows 10 or 11 x64, Aion 2, and Npcap installed for passive local capture. No Python install is needed; the package bundles the Python 3.12.10 embeddable runtime for the capture helper. The installer is currently unsigned, so Windows SmartScreen may warn; verify the SHA-256 before running.
 
@@ -43,10 +43,10 @@ RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr
 Verify an installer manually:
 
 ```
-minisign -V -P RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr -m Augur_0.3.5_x64-setup.exe
+minisign -V -P RWRiIo/udHgJ5FEIOvimRF5tc8naCeX/kxWrIAFuEnLZpl5bImmq7Cwr -m Augur_0.3.6_x64-setup.exe
 ```
 
-The trusted comment must match the manifest version, for example `version:0.3.5`.
+The trusted comment must match the manifest version, for example `version:0.3.6`.
 
 ## Disclaimer
 
