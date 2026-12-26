@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.7",
-    "notes":  "Augur v0.3.7 fixes a live bridge bug where the DPS meter stopped reading after a few minutes of combat (including long 10+ minute fights such as Eternal Ludra). WireSelfIdentityCache now preserves the live wire-self entity, pending selection, roster, and known servers across overlapping sliding-window record drains (instead of clearing self.current when the zone-entry my_char_appear record scrolls off the 8,192-record bound), including bursts larger than the drained count. LiveMeter::flow_signature now excludes mirror relay endpoints and tracks the capture path, local IP, and sorted canonical game endpoints so ExitLag mirror relay churn no longer resets wire identity state mid-session. Non-overlapping replacements and tail truncations keep their existing reset behavior. Residual limits: the installer remains unsigned, Npcap is required for passive capture, Ping_RS latency updates about every 10 seconds, two Select Character camera-cut seconds without a game UI anchor remain unmatched, a mid-session launch older than six hours with no fresh wire announcement hides saved identity as unknown, and Update alerts remain off by default.",
-    "pub_date":  "2026-12-25T21:29:19Z",
+    "version":  "0.3.8",
+    "notes":  "Augur v0.3.8 shows party members when the meter is opened mid-run (party and force HP records now count members until the roster arrives), adds Boss DPS for world bosses and raids with players outside your group (self, your party or force, and the top 10 other players by damage on the boss, titled Boss DPS), adds the four Abyss Air Raid bosses to the boss catalog so those fights lock the boss, refreshes status names for client 2.0.17 (Cursed Cloud [Player]/[NPC]), and changes the footer RAM figure to the private working set that Task Manager\u0027s Memory column shows (it previously showed private commit, which reads several times higher). Residual limits: the installer remains unsigned, Npcap is required for passive capture, the top 10 ranks only damage inside the live record window on very long fights, force groups beyond the first are not yet verified on a real capture, and Update alerts remain off by default.",
+    "pub_date":  "2026-12-26T20:51:34Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVGQWlGZHpVdVQ3RUtnOUtOMlFrdUNYbzlMMHk0YVdacGpSdWtxUFNDRG1rUjJFcENreWxmalkzY0ZScVhnejlHeGdHOGFueVRSNHduNTdDQjRSakdBYz0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjMuNw0KTGs1dFhhK2VMKzYxMEtIbDdBNENkRSt6YWt3OS96VVlaOFJwMzUvNzhWU1F3Zm5uSm4xY2JTSHl3eG5qYWZLenNkN01ZakVDYjJ1cGNkUCtvNGpsQmc9PQ0K",
-                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.3.7/Augur_0.3.7_x64-setup.exe",
-                                             "sha256":  "88c70b5ef02d01f22b4f43a09fb13dc601843abb44c2f2866227348a17c1d7b6",
-                                             "size":  23336153
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVMcGxUWWZFbm1ONFN4akYrOGFSbE9yZS9TSFhCTVdUVjlqckJzZTVVT09MMTR2VHpJUnBkamRPZmR2RjlESC9OUnpjNUlTNGFvZ1AwZ25SMEw4ZUNnTT0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjMuOA0Kd3UzWllZNlJZRzFaR0VubTRpY3VMYzdqM2RBWjF2T3JwbEdIK011Z1FkT0ZnKzgySnB0UGpZQUV3V1NkVnFVekJSOGI0R1l2TXZ0eXFySXJsdzZ0Q1E9PQ0K",
+                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.3.8/Augur_0.3.8_x64-setup.exe",
+                                             "sha256":  "5b33169e8f675e54f2529f9dfd60483a6f3646d6f8a5d07541d20c859bcb8f1e",
+                                             "size":  23355596
                                          }
                   }
 }
