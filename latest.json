@@ -1,13 +1,13 @@
 {
-    "version":  "0.3.9",
-    "notes":  "Augur v0.3.9 fixes two boss tracking bugs found in real raid runs. A single corrupt boss HP reading can no longer become the boss\u0027s max HP: on an Eternal Ludra wipe this showed the boss at almost 0 percent and skipped the 50 and 25 percent bingo gates straight to the close phase; readings far above the boss\u0027s known max HP are now discarded. A boss that reuses the entity id of an earlier player summon is now tracked: on a Dramata rerun the first boss stayed idle for the whole fight because the meter still thought that id belonged to a summon. It also confirms force group 1 and group 2 rows on a real 10-player Ludra raid. Residual limits: the installer remains unsigned, Npcap is required for passive capture, force groups 3 and 4 of a 20-player force are not yet verified on a real capture, Manager Nasium shows no callouts, and Update alerts remain off by default.",
-    "pub_date":  "2026-12-26T23:50:08Z",
+    "version":  "0.3.10",
+    "notes":  "Augur v0.3.10 makes the meter show the character you are actually playing after a restart or update. When Augur was started mid-session before the game announced your character again, it took the character from QuestLog or NotMeter, which may describe another character if they were closed while you switched; the boss plate header and the per-character Odyle and Shugo counters then belonged to the wrong character. Augur now remembers the last character it saw in the game itself and uses whichever record is newest. Residual limits: the installer remains unsigned, Npcap is required for passive capture, the first start after installing has no saved character until the game announces one, force groups 3 and 4 of a 20-player force are not yet verified on a real capture, Manager Nasium shows no callouts, and Update alerts remain off by default.",
+    "pub_date":  "2026-12-27T00:56:18Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVCb3dKb2ZrOFlGTGpud1RobmUvN1BoWSt3R2hwM1daaFdUSHo4OFRFZ0ExK1M4MjBsL3R6VEwvNEdFMDBVL3JwUUNPMjZETVRsWWN6eVRmOHpqTFd3ND0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjMuOQ0KeURHV1g2WTA2R0JNS3o5UzFBTGtHbS9ubzJjcEpxR3BqTFM1NXhqOW5aeTg0TElCcUpHdzE0U1VTMjAwZGdpSU1FRjA2Q00zUndoK0dVV0x0bzEvQmc9PQ0K",
-                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.3.9/Augur_0.3.9_x64-setup.exe",
-                                             "sha256":  "a2753e89ea26d09cc6f28337f0f5b84056ffaac0c4572a4953d99c132fdeb807",
-                                             "size":  23364833
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVFOFZIVVFTV2FHNWwwYlRydlJyR3gxTmh2bnI1OFQxaGlJTEM3Y0pscHV0WFhnKzI5ZE9SeVN5cldJV2ZkZnJGYUdEYnBocnFxYlJLb3F3bThJOElBTT0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjMuMTANCmZic0RkRXdsNVNSRnBmQjQyTHVZNW96SVZNSGozYmtSUVNod1I3WDl5aDdjVFJmbVJoclp1K0UzbzEwR2lYTkFVTUhyckpHZ3VKSHlnSUpkZGpSY0R3PT0NCg==",
+                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.3.10/Augur_0.3.10_x64-setup.exe",
+                                             "sha256":  "d467a75c4f4481a88214f558fc2589bcf90f310d2d94bb93105917323083ab3b",
+                                             "size":  23355725
                                          }
                   }
 }

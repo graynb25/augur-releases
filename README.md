@@ -15,17 +15,17 @@ The source repository stays private. No source code, captures, videos or persona
 
 ## Current status
 
-v0.3.9 was published on 2026-12-26 and is the current build. v0.3.8 showed the party when opened mid-run, added Boss DPS, the Abyss Air Raid bosses and Task Manager RAM; v0.3.7 fixed the meter stopping mid-fight on long fights such as Eternal Ludra; v0.3.6 fixed the CubeCard halo squares, compacted Target/Alert/Combat overlays, fixed leader DPS `/s` clipping, and removed the synchronous `tasklist.exe` bridge stall; v0.3.5 fixed the mid-fight boss-drop regression and BossPlate stagger break state; v0.3.4 refreshed the HUD visuals, layout editor and reliability; v0.3.3 added Select Character/world map menu hiding, hover panel autohide, relay flow rediscovery, newest-profile identity and Shugo/Odyle login updates; v0.3.2 fixed Settings clicks, the compact footer, mid-session ping and live capture leases; v0.3.1 added the tray icon, real app icon and plain-language UI; and v0.3.0 was the first public build.
+v0.3.10 was published on 2026-12-26 and is the current build. v0.3.9 fixed the Eternal Ludra bingo gates and bosses that reuse an old id; v0.3.8 showed the party when opened mid-run, added Boss DPS, the Abyss Air Raid bosses and Task Manager RAM; v0.3.7 fixed the meter stopping mid-fight on long fights such as Eternal Ludra; v0.3.6 fixed the CubeCard halo squares, compacted Target/Alert/Combat overlays, fixed leader DPS `/s` clipping, and removed the synchronous `tasklist.exe` bridge stall; v0.3.5 fixed the mid-fight boss-drop regression and BossPlate stagger break state; v0.3.4 refreshed the HUD visuals, layout editor and reliability; v0.3.3 added Select Character/world map menu hiding, hover panel autohide, relay flow rediscovery, newest-profile identity and Shugo/Odyle login updates; v0.3.2 fixed Settings clicks, the compact footer, mid-session ping and live capture leases; v0.3.1 added the tray icon, real app icon and plain-language UI; and v0.3.0 was the first public build.
 
-- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.9
-- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.9/Augur_0.3.9_x64-setup.exe (23,364,833 bytes, SHA-256 `a2753e89ea26d09cc6f28337f0f5b84056ffaac0c4572a4953d99c132fdeb807`)
-- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.9/Augur_0.3.9_portable_x64.zip (30,081,186 bytes, SHA-256 `3f8ecd3f0e0821e818e00d14478ebd94804138fd76669549e6a741ec5a0217d8`)
+- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.3.10
+- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.3.10/Augur_0.3.10_x64-setup.exe (23,355,725 bytes, SHA-256 `d467a75c4f4481a88214f558fc2589bcf90f310d2d94bb93105917323083ab3b`)
+- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.3.10/Augur_0.3.10_portable_x64.zip (30,083,852 bytes, SHA-256 `9a40a33022361afc6789ccdbf0ddcca9c4c1bf30347a5aa8b8e111707fe92113`)
 - Checksums: [SHA256SUMS.txt](SHA256SUMS.txt)
 - Update manifest: [latest.json](latest.json)
-- Release notes: [RELEASE_NOTES_v0.3.9.md](RELEASE_NOTES_v0.3.9.md)
-- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.8
+- Release notes: [RELEASE_NOTES_v0.3.10.md](RELEASE_NOTES_v0.3.10.md)
+- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.9
 
-v0.3.9 fixes the Eternal Ludra bingo gates being skipped by a corrupt boss HP reading, and fixes bosses staying idle when they reuse the id of an earlier summon. See the release notes for details.
+v0.3.10 makes Augur show the character you are actually playing after a restart or an in-app update, instead of a character QuestLog or NotMeter saw last. See the release notes for details.
 
 Requirements: Windows 10 or 11 x64, Aion 2, and Npcap installed for passive local capture. No Python install is needed; the package bundles the Python 3.12.10 embeddable runtime for the capture helper. The installer is currently unsigned, so Windows SmartScreen may warn; verify the SHA-256 before running.
 
