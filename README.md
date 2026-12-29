@@ -15,15 +15,15 @@ The source repository stays private. No source code, captures, videos or persona
 
 ## Current status
 
-v0.4.0 was published on 2026-12-28 and is the current build. v0.3.10 made Augur show the character you are actually playing after a restart or an in-app update; v0.3.9 fixed the Eternal Ludra bingo gates and bosses that reuse an old id; v0.3.8 showed the party when opened mid-run, added Boss DPS, the Abyss Air Raid bosses and Task Manager RAM; v0.3.7 fixed the meter stopping mid-fight on long fights such as Eternal Ludra; v0.3.6 fixed the CubeCard halo squares, compacted Target/Alert/Combat overlays, fixed leader DPS `/s` clipping, and removed the synchronous `tasklist.exe` bridge stall; v0.3.5 fixed the mid-fight boss-drop regression and BossPlate stagger break state; v0.3.4 refreshed the HUD visuals, layout editor and reliability; v0.3.3 added Select Character/world map menu hiding, hover panel autohide, relay flow rediscovery, newest-profile identity and Shugo/Odyle login updates; v0.3.2 fixed Settings clicks, the compact footer, mid-session ping and live capture leases; v0.3.1 added the tray icon, real app icon and plain-language UI; and v0.3.0 was the first public build.
+v0.4.1 was published on 2026-12-28 and is the current build; it fixes v0.4.0 staying on Waiting for AION 2 and shows the waiting card at the meter position. v0.4.0 added combat history. v0.3.10 made Augur show the character you are actually playing after a restart or an in-app update; v0.3.9 fixed the Eternal Ludra bingo gates and bosses that reuse an old id; v0.3.8 showed the party when opened mid-run, added Boss DPS, the Abyss Air Raid bosses and Task Manager RAM; v0.3.7 fixed the meter stopping mid-fight on long fights such as Eternal Ludra; v0.3.6 fixed the CubeCard halo squares, compacted Target/Alert/Combat overlays, fixed leader DPS `/s` clipping, and removed the synchronous `tasklist.exe` bridge stall; v0.3.5 fixed the mid-fight boss-drop regression and BossPlate stagger break state; v0.3.4 refreshed the HUD visuals, layout editor and reliability; v0.3.3 added Select Character/world map menu hiding, hover panel autohide, relay flow rediscovery, newest-profile identity and Shugo/Odyle login updates; v0.3.2 fixed Settings clicks, the compact footer, mid-session ping and live capture leases; v0.3.1 added the tray icon, real app icon and plain-language UI; and v0.3.0 was the first public build.
 
-- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.4.0
-- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.4.0/Augur_0.4.0_x64-setup.exe (24,550,628 bytes, SHA-256 `df83f4baa98b039054a0f4ba2dcd60712b870ba88680004f0f48385492343847`)
-- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.4.0/Augur_0.4.0_portable_x64.zip (31,250,726 bytes, SHA-256 `c3dbfbf988637c6ca20f7c57663eea419ff59cb55a8f361e75a06e9bfad0a4e7`)
+- Release page and notes: https://github.com/graynb25/augur-releases/releases/tag/v0.4.1
+- Installer: https://github.com/graynb25/augur-releases/releases/download/v0.4.1/Augur_0.4.1_x64-setup.exe (24,775,798 bytes, SHA-256 `2625b1c11eec710c66b3ee07d7be715cc53a6d72c6708ed2ad3f56cee8839381`)
+- Portable zip: https://github.com/graynb25/augur-releases/releases/download/v0.4.1/Augur_0.4.1_portable_x64.zip (31,636,702 bytes, SHA-256 `c1ae7c8129f9bf7088d0be3233ac9da65c5e021bae391bcfc3970fe5d6049973`)
 - Checksums: [SHA256SUMS.txt](SHA256SUMS.txt)
 - Update manifest: [latest.json](latest.json)
-- Release notes: [RELEASE_NOTES_v0.4.0.md](RELEASE_NOTES_v0.4.0.md)
-- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.3.10
+- Release notes: [RELEASE_NOTES_v0.4.1.md](RELEASE_NOTES_v0.4.1.md)
+- Previous release: https://github.com/graynb25/augur-releases/releases/tag/v0.4.0
 
 v0.4.0 adds combat history: a History window that keeps your fights per character on this PC, with a fight list, dungeon runs, encounter detail, an animated replay, a compare view, and personal bests and statistics. Recording is off by default; turn on Record combat history in Settings. The meter also starts the fight clock when the boss first loses health, stops a fight like NotMeter and shows Paused, shows the game's instance clock as Dungeon time, and measures shares against the boss's max HP. See the release notes for details.
 

@@ -1,13 +1,13 @@
 {
-    "version":  "0.4.0",
-    "notes":  "Augur v0.4.0 adds combat history. History opens in its own window from the tray menu or the meter\u0027s hover panel and keeps your fights per character on this PC: a fight list with results, a Runs view that groups fights into dungeon runs, encounter detail with damage, healing, buffs, casts, deaths and damage taken, an animated replay you can scrub, a compare view for two fights against the same boss, and personal bests and statistics. Recording is off by default; turn on Record combat history in Settings and it applies the next time Augur starts. Recording is also cheaper, writing only around fights and rewriting its files less often. The meter changes too: the fight clock starts when the boss first loses health, a fight stops like NotMeter when the boss leaves combat or takes no damage for 30 seconds and shows Paused, Dungeon time shows the game\u0027s instance clock inside an instance, and shares are now measured against the boss\u0027s max HP so they read lower when the party has dealt only part of it. Heals on allies no longer count as the healer\u0027s damage in History, a summon\u0027s re-apply of a buff is no longer counted as an extra application, and History no longer leaves its temporary recording file behind. The character window is coming in 0.5.0 and is not part of this release. Residual limits: recording is off by default until its memory use over long sessions is confirmed, some replay timeline lanes and the replay clock are still being finished, runs are inferred from the fights, healing shows raw amounts, importing QuestLog history is not included, the installer remains unsigned, Npcap is required for passive capture, force groups 3 and 4 of a 20-player force are not yet verified on a real capture, Manager Nasium shows no callouts, and Update alerts remain off by default.",
-    "pub_date":  "2026-12-29T00:51:34Z",
+    "version":  "0.4.1",
+    "notes":  "Augur v0.4.1 fixes the meter staying on Waiting for AION 2 after updating to 0.4.0. The bridge and updater now match the release, and the waiting card shows at your meter position.",
+    "pub_date":  "2026-12-29T02:54:06Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVMNzNYNU93L1krelkwVHFDWkRpVXd2WjZZS1JyUnhZTGpPWWx6blJMMFcrNTZIak55aW9hTzRpSzVSRGtFUlN1eTVJdjZkTzJVQTVYdzFpNjJaOHFndz0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjQuMA0KL0VXWks2eWk3cDhWdHN4OUY1Sk5PejdhSDRTcHlPbHdtWHR4V0VMYk5Nckp4ZmhtclJpZDZlY3dFbmwxdWRkcGRsWlQ1TVM2WldOUi9RLzZMQ0d2RGc9PQ0K",
-                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.4.0/Augur_0.4.0_x64-setup.exe",
-                                             "sha256":  "df83f4baa98b039054a0f4ba2dcd60712b870ba88680004f0f48385492343847",
-                                             "size":  24550628
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVJcTNvL2hpbUxGTTVEb29qdmhmNFFzb3JZL2R4ZVNtdUlMejliUEtFYktvdEJTazNxSDRzYTNMV0w2dWNUZ2xycFlPblRUWGo0WVVoanE1Tk00UEp3ST0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjQuMQ0KVlNPN3Jkb0hJZGhpb0QzTWxCc05NdDZUTHJRaEVHWllVYytCWTlXTmYramVuZnhOTWpPcE92clZSckJaQWMwWUV3VkhkNi9lWGZXbmZpVk4rQ3p0Q2c9PQ0K",
+                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.4.1/Augur_0.4.1_x64-setup.exe",
+                                             "sha256":  "2625b1c11eec710c66b3ee07d7be715cc53a6d72c6708ed2ad3f56cee8839381",
+                                             "size":  24775798
                                          }
                   }
 }
