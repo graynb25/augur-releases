@@ -1,13 +1,13 @@
 {
-    "version":  "0.4.1",
-    "notes":  "Augur v0.4.1 fixes the meter staying on Waiting for AION 2 after updating to 0.4.0. The bridge and updater now match the release, and the waiting card shows at your meter position.",
-    "pub_date":  "2026-12-29T02:54:06Z",
+    "version":  "0.4.2",
+    "notes":  "Augur v0.4.2 now saves every fight in History on this PC. Fights you already saved keep their replay. Save run capture, which keeps the full record needed for replay, is a separate Settings option: it starts on if Record combat history was on before, otherwise off. Changes apply when you close Settings. When you start augur while AION 2 is already open in the background, the overlay now shows instead of staying hidden.",
+    "pub_date":  "2026-12-29T22:27:44Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVJcTNvL2hpbUxGTTVEb29qdmhmNFFzb3JZL2R4ZVNtdUlMejliUEtFYktvdEJTazNxSDRzYTNMV0w2dWNUZ2xycFlPblRUWGo0WVVoanE1Tk00UEp3ST0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjQuMQ0KVlNPN3Jkb0hJZGhpb0QzTWxCc05NdDZUTHJRaEVHWllVYytCWTlXTmYramVuZnhOTWpPcE92clZSckJaQWMwWUV3VkhkNi9lWGZXbmZpVk4rQ3p0Q2c9PQ0K",
-                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.4.1/Augur_0.4.1_x64-setup.exe",
-                                             "sha256":  "2625b1c11eec710c66b3ee07d7be715cc53a6d72c6708ed2ad3f56cee8839381",
-                                             "size":  24775798
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVLdEh3QmNCV0Q2UitRVjZ3NVhIbUhSUFRiWmZwcTNNcXhTaTJacjVXeVFqR2JwbjFEcVp0NjNieEhKdVRBRndudzVwQ3VUTzZEYUJ5dlBLeW9LMXl3TT0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjQuMg0KMzZ6SFRGM2ZhK1Bnc3JjdEVSbjFLSityTXUrMlhyV0VPbzU3V3dVVXh0aTlML0wyQnlOVkFrZjNPcGg4cGV4eEIwSFBaaERoWFdqN3B3dVVPT3lXQ1E9PQ0K",
+                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.4.2/Augur_0.4.2_x64-setup.exe",
+                                             "sha256":  "20f654f2b2efd5698b027c88d1874943587f87dfea7572847cbfbce4185b0bd9",
+                                             "size":  24772992
                                          }
                   }
 }
