@@ -1,13 +1,13 @@
 {
-    "version":  "0.4.2",
-    "notes":  "Augur v0.4.2 now saves every fight in History on this PC. Fights you already saved keep their replay. Save run capture, which keeps the full record needed for replay, is a separate Settings option: it starts on if Record combat history was on before, otherwise off. Changes apply when you close Settings. When you start augur while AION 2 is already open in the background, the overlay now shows instead of staying hidden.",
-    "pub_date":  "2026-12-29T22:27:44Z",
+    "version":  "0.4.3",
+    "notes":  "Augur v0.4.3 fixes the meter and History. No more unknown players after entering a dungeon, a stale second copy of your own row is gone, and the meter no longer jumps between two bosses. History saves each boss fight once with the right totals, and its window opens in front of the game. Known issues: Dungeon time can be missing for part of a run, some live alerts can be missing from the fight detail, your own row is sometimes not marked as yours, and in rare cases a boss kill is not saved.",
+    "pub_date":  "2026-12-30T23:16:02Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVLdEh3QmNCV0Q2UitRVjZ3NVhIbUhSUFRiWmZwcTNNcXhTaTJacjVXeVFqR2JwbjFEcVp0NjNieEhKdVRBRndudzVwQ3VUTzZEYUJ5dlBLeW9LMXl3TT0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjQuMg0KMzZ6SFRGM2ZhK1Bnc3JjdEVSbjFLSityTXUrMlhyV0VPbzU3V3dVVXh0aTlML0wyQnlOVkFrZjNPcGg4cGV4eEIwSFBaaERoWFdqN3B3dVVPT3lXQ1E9PQ0K",
-                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.4.2/Augur_0.4.2_x64-setup.exe",
-                                             "sha256":  "20f654f2b2efd5698b027c88d1874943587f87dfea7572847cbfbce4185b0bd9",
-                                             "size":  24772992
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVLNkVSM0krV1h5WlNMSUMvSG1HQy9GYjRERFVZQlpiS1BJeTNyQ2xpT1BoWGsyQnUzSFFUZ1ErWVdjUGwvamIwRC9YNXZCZzdlMTZxWGxGb3hueUNBMD0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjQuMw0KVkJtR283NnROQW15S3NpejY2S3Bhazd3N3d6SFZ5TGUxNy9SYXplcmlheG81SjliZ0haU3lPdEI5ZGgrUDV2bE11SFc1Q0NYRnk0ajBITTcxL0wrQUE9PQ0K",
+                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.4.3/Augur_0.4.3_x64-setup.exe",
+                                             "sha256":  "b4469c2e356fbe03562f6ef47655f1bd56865b4301b63ee03fb4b68843f9d044",
+                                             "size":  24811481
                                          }
                   }
 }
