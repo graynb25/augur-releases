@@ -1,13 +1,13 @@
 {
-    "version":  "0.4.3",
-    "notes":  "Augur v0.4.3 fixes the meter and History. No more unknown players after entering a dungeon, a stale second copy of your own row is gone, and the meter no longer jumps between two bosses. History saves each boss fight once with the right totals, and its window opens in front of the game. Known issues: Dungeon time can be missing for part of a run, some live alerts can be missing from the fight detail, your own row is sometimes not marked as yours, and in rare cases a boss kill is not saved.",
-    "pub_date":  "2026-12-30T23:16:02Z",
+    "version":  "0.5.0",
+    "notes":  "Augur v0.5.0 has a new look for the whole app, with boss portraits on the meter. In Eternal Ludra a card tells you which aura you have. The replay shows boss attacks, buffs, debuffs and deaths, and History groups your runs. Fixed: augur works without ExitLag, boss alerts keep working after a teleport inside a dungeon, your own row stays marked as yours when the connection changes, world boss kills are saved complete, and live alerts are also in the fight detail. Known issues: changing the overlay size or opacity may not take effect, and at overlay size 2 the target and alert cards can cover part of the boss plate; move them in the layout editor.",
+    "pub_date":  "2027-01-01T01:53:52Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVLNkVSM0krV1h5WlNMSUMvSG1HQy9GYjRERFVZQlpiS1BJeTNyQ2xpT1BoWGsyQnUzSFFUZ1ErWVdjUGwvamIwRC9YNXZCZzdlMTZxWGxGb3hueUNBMD0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjQuMw0KVkJtR283NnROQW15S3NpejY2S3Bhazd3N3d6SFZ5TGUxNy9SYXplcmlheG81SjliZ0haU3lPdEI5ZGgrUDV2bE11SFc1Q0NYRnk0ajBITTcxL0wrQUE9PQ0K",
-                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.4.3/Augur_0.4.3_x64-setup.exe",
-                                             "sha256":  "b4469c2e356fbe03562f6ef47655f1bd56865b4301b63ee03fb4b68843f9d044",
-                                             "size":  24811481
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIG1pbmlzaWduIHNlY3JldCBrZXkNClJVUmlJby91ZEhnSjVEV1UxTUN5ek9UV3NxSE1IaDg2L1BNNk5LbWVGbDNabXhvQjMxcnZrWm9QZXpzZFNodkVVMG8zS1RyR1pFNFNJRjVaMXpGcjllR1R3L1BFY2pvbi9nZz0NCnRydXN0ZWQgY29tbWVudDogdmVyc2lvbjowLjUuMA0KckVkL3hPTmRlWHRtTTBmY25rMWVHRnhuS1drMUxmd2Z4TUdtTDZSbGJvWGszbW81dkdsNUlEeC9EMXRYQVhObmN4RHk3UUJrL2xUcXBuQ2xEODEvQlE9PQ0K",
+                                             "url":  "https://github.com/graynb25/augur-releases/releases/download/v0.5.0/Augur_0.5.0_x64-setup.exe",
+                                             "sha256":  "da25c0b7ca41d9dbf7c7ea279987fa40e01d1a50fdb17f4ec296576ffdbebef0",
+                                             "size":  25149936
                                          }
                   }
 }
